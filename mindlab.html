@@ -300,6 +300,33 @@
   .contact .tel-cord{height:200px}
   @media(max-width:720px){.hero .tel{position:absolute;right:4%;top:70px;width:62px;translate:none}}
   @media (prefers-reduced-motion:reduce){.tel{animation:none}}
+
+  /* Landing de Become Her */
+  .landing-show{margin-top:50px;text-align:center}
+  .lp-label{font-family:var(--label);font-weight:600;font-size:1.25rem;color:var(--wine);margin-bottom:18px}
+  .browser{max-width:980px;margin:0 auto;border-radius:14px;overflow:hidden;background:#2d1f2b;box-shadow:0 30px 60px rgba(61,4,32,.25)}
+  .browser .bar{display:flex;align-items:center;gap:7px;padding:10px 14px;color:#cdb8c4;font-family:var(--label);font-size:.8rem}
+  .browser .bar i{width:11px;height:11px;border-radius:50%;background:#e2615a}.browser .bar i:nth-child(2){background:#e6b54a}.browser .bar i:nth-child(3){background:#5fbf6a}
+  .browser .bar span{margin-left:10px}
+  .browser video{display:block;width:100%}
+  .intro-mobile{display:none}
+  /* ===== Solo celular ===== */
+  @media(max-width:720px){
+    .intro-img{display:none}
+    .intro-mobile{display:grid;gap:22px;margin-top:22px}
+    .intro-mobile img{width:100%;border-radius:4px}
+    .intro-mobile img:last-child{width:100%}
+    .results{grid-template-columns:1fr 1fr}
+    .results b{font-size:1.7rem}
+    .gallery{gap:24px}
+    .own{padding:70px 0 20px}
+    .own-media{margin-top:10px}
+    .landing-show{margin-top:34px}
+    .browser .bar span{font-size:.7rem}
+    .match-row{grid-template-columns:1fr}
+    .reels{grid-auto-columns:78%}
+    .hero .pitch{font-size:1.05rem}
+  }
 </style>
 <link id="fuentes-estudio" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=La+Belle+Aurore&amp;family=Fredoka:wght@500;600;700&amp;family=Lexend:wght@500;600&amp;family=Inter+Tight:wght@400;500;700;800&amp;display=swap"></head>
 <body>
@@ -374,6 +401,7 @@
   <div class="wrap">
     <h2 class="reveal">Hi, I’m Estef</h2>
     <img class="intro-img reveal" src="img/intro-canva.jpg" alt="Bienvenido a mi mundo: libreta Where creativity meets strategy con mis herramientas (Canva, Illustrator, Notion, Claude, Excel, Photoshop, CapCut, ChatGPT) y mi foto. +3 años de experiencia, experiencia internacional, creatividad con resultados virales.">
+    <div class="intro-mobile reveal"><img src="img/intro-cuaderno.jpg" alt="Libreta: Where creativity meets strategy, con mis herramientas"><img src="img/intro-foto.jpg" alt="Mi foto: +3 años de experiencia, experiencia internacional, creatividad con resultados virales"></div>
   </div>
 </section>
 
@@ -565,7 +593,7 @@
       <video class="desk" src="img/become-her/app-escritorio.mp4" poster="img/become-her/escritorio.jpg" autoplay muted loop playsinline aria-label="The Year I Become Her en computadora"></video>
       <img class="cel" src="img/become-her/app-celular.jpg" alt="The Year I Become Her en el celular">
     </div>
-  </div>
+    </div>
 </section>
 
 <!-- PARA MINDLAB -->
